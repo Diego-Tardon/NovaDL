@@ -1,0 +1,11 @@
+build/
+dist/
+bin/
+bin_off/
+*.exe
+*.pkg
+*.toc
+*.pyz
+build_log.txt
+__pycache__/
+*.pyc
